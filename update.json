@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "latest": "0.1.0",
-    "download": "https://github.com/voidv469-ship-it/VRCAStudio-Updates/releases"
+    "latest": "0.2.0",
+    "download": "https://gofile.io/d/ZZCVYkyq"
   },
   "engine": {
     "latest": "1.0.0",
-    "download": "https://github.com/voidv469-ship-it/VRCAStudio-Updates/releases",
+    "download": "https://gofile.io/d/Hczl2HoG",
     "minApp": "0.1.0"
   }
 }
